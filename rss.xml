@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: replace https://example.com with the real SITE_URL -->
+<rss version="2.0"><channel><title>The Oatmeal Pot</title><link>https://example.com/</link><description>Korean home cooking, ingredients and grocery guidance.</description><language>en</language>
+<item><title>Kimchi jjigae and doenjang jjigae, without the guesswork</title><link>https://example.com/articles/kimchi-jjigae-doenjang-jjigae-recipes.html</link><guid>https://example.com/articles/kimchi-jjigae-doenjang-jjigae-recipes.html</guid><pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><description>Two stew recipes with substitutions, costs and troubleshooting.</description></item>
+<item><title>The Korean grocery guide</title><link>https://example.com/articles/korean-grocery-ingredients-guide.html</link><guid>https://example.com/articles/korean-grocery-ingredients-guide.html</guid><pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><description>What to buy first, what to skip, and what things cost.</description></item>
+</channel></rss>

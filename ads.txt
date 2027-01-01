@@ -1,0 +1,2 @@
+# ads.txt placeholder — uncomment and replace pub-XXXXXXXXXXXXXXXX with the real AdSense publisher ID before launch.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
